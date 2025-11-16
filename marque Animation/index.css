@@ -1,0 +1,379 @@
+@font-face {
+  font-family: monument;
+  src: url(/MonumentExtended-Ultrabold.otf);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  font-family: "gilroy";
+}
+
+.main {
+  width: 100%;
+  height: 100%;
+  background-color: #f8f8f8;
+  padding-top: 1.8rem;
+  position: relative;
+}
+.main .nav {
+  border-top: 1px solid #000;
+  border-bottom: 1px solid #000;
+  width: 100%;
+  height: 12vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.main .nav h2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-right: 2px solid;
+  height: 100%;
+  width: 20%;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+.main .nav h1 {
+  font-family: monument;
+  font-size: 2rem;
+  letter-spacing: -1px;
+  height: 100%;
+  width: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.main .nav h2:nth-last-child(2) {
+  width: 29%;
+}
+.main .nav h2:nth-last-child(1) {
+  width: 12%;
+}
+.main .center {
+  width: 100%;
+  height: 84vh;
+  padding: 1.1vw 7vw;
+  position: relative;
+}
+.main .center .content {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.main .center .content video {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.main .center .content .overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 53vh;
+  padding: 1.8vw;
+}
+.main .center .content .overlay .over1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  color: #fff;
+  padding: 1rem;
+}
+.main .center .content .overlay .over1 h1 {
+  font-size: 3rem;
+  font-family: monument;
+  font-weight: 600;
+}
+.main .center .content .overlay .over1 h2 {
+  padding: 1rem 1.2rem;
+  border-radius: 50%;
+  border: 1px solid #fff;
+}
+.main .over2 {
+  padding: 1rem;
+  border-top: 1px solid #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 1.5rem;
+}
+.main .over2 h2 {
+  color: #fff;
+}
+.main .scroll {
+  width: 100%;
+  overflow: hidden;
+  padding: 1rem;
+  position: relative;
+}
+.main .scroll .track {
+  display: flex;
+  gap: 0.9rem;
+  animation: scrollAnim 10s linear infinite;
+}
+.main .scroll .photo {
+  width: 14vw;
+  height: 14vw;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 50%;
+}
+.main .scroll .photo img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+@keyframes scrollAnim {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+.main .alphabet {
+  width: 100%;
+  height: 18vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+}
+.main .alphabet h5 {
+  font-style: italic;
+  text-transform: uppercase;
+  font-size: 1.1rem;
+  font-weight: 500;
+  border-bottom: 1px solid #000;
+  margin-right: 0.5rem;
+  letter-spacing: 4px;
+}
+.main .alphabet h6 {
+  letter-spacing: 4px;
+  padding: 0.6rem 0.6rem;
+  font-size: 0.9rem;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.main .alphabet h6:hover {
+  border: 1px solid #000000;
+}
+.main .sec1 {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1vw 4vw;
+}
+.main .sec1 .part1 {
+  width: 50%;
+  height: 100%;
+  background-image: url(/part1.avif);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.main .sec1 .part2 {
+  width: 40%;
+  height: 100%;
+}
+.main .sec1 .part2 img {
+  width: 100%;
+  height: 60%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.main .sec1 .part2 .content {
+  width: 100%;
+  height: 40%;
+  padding: 1.3vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.main .sec1 .part2 .content p {
+  width: 50%;
+  font-size: 0.9rem;
+  font-weight: 400;
+}
+.main h1 {
+  font-size: 1.8rem;
+  text-transform: uppercase;
+  margin-left: 3.5vw;
+  font-weight: 900;
+  padding: 0.2rem;
+}
+.main .sec2 {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: start;
+  gap: 8vw;
+  padding: 2vw;
+}
+.main .sec2 .part1 {
+  width: 35%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 3vw;
+  padding-left: 1vw;
+  position: relative;
+}
+.main .sec2 .part1 img {
+  width: 60%;
+  height: 60%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+}
+.main .sec2 .part1 #img {
+  width: 10%;
+  height: 10%;
+  position: absolute;
+  top: 26%;
+  right: 48%;
+}
+.main .sec2 .part1 h5 {
+  font-size: 0.9rem;
+}
+.main .sec2 .part2 {
+  width: 48%;
+  height: 100%;
+  background-image: url(/photo1.avif);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.main .sec3 {
+  width: 100%;
+  height: 60%;
+  padding: 2vw;
+}
+.main .sec3 .image {
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+  border-radius: 0.3rem;
+}
+.main .sec3 .image img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+}
+.main .sec4 {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 3vw 4vw;
+}
+.main .sec4 h1 {
+  text-align: center;
+  text-transform: uppercase;
+  font-family: monument;
+  font-weight: 700;
+}
+.main .sec4 .elem {
+  position: relative;
+  margin-top: 1rem;
+  width: 100%;
+  height: 7vw;
+  border-top: 2px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0vw 1vw;
+}
+.main .sec4 .elem h4 {
+  width: 6%;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+.main .sec4 .elem img {
+  border-radius: 50%;
+  opacity: 0;
+  position: absolute;
+  left: 15%;
+  top: 5%;
+  width: 95px;
+  height: 90px;
+  background-color: red;
+  -o-object-fit: cover;
+     object-fit: cover;
+  transition: all linear 0.3s;
+  -o-object-position: center;
+     object-position: center;
+}
+.main .sec4 .elem .elem-flex {
+  width: 49%;
+}
+.main .sec4 .elem .elem-flex h3 {
+  font-weight: 800;
+}
+.main .sec4 .elem .elem-flex h5 {
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+.main .sec4 .elem:nth-last-child(1) {
+  border-bottom: 2px solid;
+  padding: 4vw 1vw;
+}
+.main .sec4 .elem:nth-last-child(1) img {
+  left: 50%;
+}
+.main .sec4 .elem:nth-last-child(2) img {
+  left: 50%;
+}
+.main .sec4 .elem:hover img {
+  opacity: 1;
+  left: 25%;
+}
+.main .marq {
+  padding: 1.7vw;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  flex-wrap: nowrap;
+  overflow-x: hidden;
+  overflow-y: hidden;
+}
+.main .marq h1 {
+  font-size: 3rem;
+  font-weight: 900;
+  font-family: monument;
+  -webkit-text-stroke: 2px black;
+  color: transparent;
+  flex-shrink: 0;
+  letter-spacing: 3px;
+  animation: move 5s linear infinite;
+  white-space: nowrap;
+}
+@keyframes move {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+.main .footer {
+  width: 100%;
+  height: 100%;
+}/*# sourceMappingURL=index.css.map */
